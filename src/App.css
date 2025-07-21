@@ -1,0 +1,124 @@
+/* Beautiful gradient background image + fallback color */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  background-attachment: fixed;
+   min-height: 100vh;   /* cover full viewport height */
+  display: flex;       /* enable flexbox */
+  justify-content: center; /* horizontal centering */
+  align-items: center; 
+  color: #333;
+  min-height: 100vh;
+}
+
+/* Main app container with subtle transparency */
+.app {
+  max-width: 500px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+/* Input, select, and add button */
+.input-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input[type="text"],
+select {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #c4b5fd;
+  border-radius: 6px;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #8b5cf6; /* Primary purple */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #7c3aed; /* Darker purple on hover */
+}
+
+/* Sort dropdown container */
+.sort-container {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sort-container select {
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #c4b5fd;
+  border-radius: 6px;
+}
+
+/* Task list styles */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+li {
+  background: #f3e8ff; /* Soft lavender card background */
+  border: 1px solid #d8b4fe; /* Light purple border */
+  border-left: 5px solid #a855f7; /* Accent purple */
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+li .task-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+li .task-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+li .task-main span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li .task-main span.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+li .task-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+li .task-actions button {
+  padding: 0.3rem 0.7rem;
+  font-size: 0.8rem;
+  background: #ec4899; /* Pinkish button for Edit/Delete */
+}
+
+li .task-actions button:hover {
+  background: #db2777; /* Darker pink on hover */
+}
+
+li small {
+  color: #6b7280;
+  font-size: 0.75rem;
+}
